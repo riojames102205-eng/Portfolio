@@ -1225,3 +1225,64 @@
 </body>
 
 </html>
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+
+    const copyButton = document.getElementById("copyEmailBtn");
+    const emailText = document.getElementById("contactEmail");
+
+    if (!copyButton || !emailText) {
+        console.log("Copy email elements not found.");
+        return;
+    }
+
+    copyButton.addEventListener("click", function () {
+
+        const email = emailText.textContent.trim();
+
+        navigator.clipboard.writeText(email)
+            .then(function () {
+
+                copyButton.textContent = "Copied!";
+
+                setTimeout(function () {
+                    copyButton.textContent = "Copy";
+                }, 1500);
+
+            })
+            .catch(function () {
+
+                // Fallback method
+                const input = document.createElement("input");
+
+                input.value = email;
+                input.style.position = "fixed";
+                input.style.opacity = "0";
+
+                document.body.appendChild(input);
+
+                input.focus();
+                input.select();
+
+                try {
+                    document.execCommand("copy");
+
+                    copyButton.textContent = "Copied!";
+
+                    setTimeout(function () {
+                        copyButton.textContent = "Copy";
+                    }, 1500);
+
+                } catch (error) {
+
+                    alert("Copy failed. Please copy the email manually.");
+
+                }
+
+                document.body.removeChild(input);
+            });
+    });
+
+});
+</script>
