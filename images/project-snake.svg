@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" role="img" aria-labelledby="title desc">
+  <title id="title">Snake game preview</title>
+  <desc id="desc">A dark game board with a green snake and a bright target.</desc>
+  <rect width="960" height="540" fill="#102b2f"/>
+  <circle cx="120" cy="82" r="120" fill="#174046"/>
+  <circle cx="862" cy="500" r="158" fill="#173c40"/>
+  <rect x="188" y="34" width="584" height="472" rx="24" fill="#f5faf9"/>
+  <rect x="188" y="34" width="584" height="72" rx="24" fill="#ffffff"/>
+  <path d="M188 80h584v26H188z" fill="#ffffff"/>
+  <text x="232" y="81" fill="#173c40" font-family="Arial, sans-serif" font-size="24" font-weight="700">SNAKE</text>
+  <rect x="605" y="52" width="130" height="36" rx="18" fill="#e8f3f1"/>
+  <text x="670" y="77" text-anchor="middle" fill="#315c57" font-family="Arial, sans-serif" font-size="16" font-weight="700">SCORE  120</text>
+  <rect x="222" y="124" width="516" height="346" rx="12" fill="#122f32"/>
+  <path d="M274 124v346M326 124v346M378 124v346M430 124v346M482 124v346M534 124v346M586 124v346M638 124v346M690 124v346M222 176h516M222 228h516M222 280h516M222 332h516M222 384h516M222 436h516" stroke="#204247" stroke-width="2"/>
+  <g fill="#36b37e">
+    <rect x="326" y="280" width="48" height="48" rx="9"/>
+    <rect x="378" y="280" width="48" height="48" rx="9"/>
+    <rect x="430" y="280" width="48" height="48" rx="9"/>
+    <rect x="430" y="228" width="48" height="48" rx="9"/>
+    <rect x="430" y="176" width="48" height="48" rx="9"/>
+  </g>
+  <rect x="433" y="179" width="42" height="42" rx="8" fill="#67d69d"/>
+  <circle cx="451" cy="197" r="3" fill="#102b2f"/>
+  <circle cx="465" cy="197" r="3" fill="#102b2f"/>
+  <circle cx="638" cy="384" r="15" fill="#f2b84b"/>
+  <circle cx="638" cy="384" r="6" fill="#ffe29a"/>
+</svg>

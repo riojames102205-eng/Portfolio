@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" role="img" aria-labelledby="title desc">
+  <title id="title">Calculator website preview</title>
+  <desc id="desc">A clean calculator interface with a large display and keypad.</desc>
+  <rect width="960" height="540" fill="#e8f3f1"/>
+  <circle cx="120" cy="448" r="112" fill="#c7e4df"/>
+  <circle cx="846" cy="82" r="130" fill="#d4e9e5"/>
+  <rect x="228" y="54" width="504" height="432" rx="28" fill="#ffffff"/>
+  <rect x="228" y="54" width="504" height="54" rx="28" fill="#123d3a"/>
+  <path d="M228 82h504v26H228z" fill="#123d3a"/>
+  <circle cx="264" cy="81" r="7" fill="#b9ddd5"/>
+  <circle cx="288" cy="81" r="7" fill="#b9ddd5"/>
+  <circle cx="312" cy="81" r="7" fill="#b9ddd5"/>
+  <rect x="266" y="132" width="428" height="82" rx="15" fill="#f3f8f7"/>
+  <text x="654" y="164" text-anchor="end" fill="#66817d" font-family="Arial, sans-serif" font-size="18">128 × 4</text>
+  <text x="654" y="199" text-anchor="end" fill="#153d39" font-family="Arial, sans-serif" font-size="36" font-weight="700">512</text>
+  <g font-family="Arial, sans-serif" font-size="22" font-weight="700" text-anchor="middle">
+    <rect x="266" y="234" width="92" height="52" rx="12" fill="#dcebe8"/><text x="312" y="268" fill="#315c57">AC</text>
+    <rect x="378" y="234" width="92" height="52" rx="12" fill="#dcebe8"/><text x="424" y="268" fill="#315c57">±</text>
+    <rect x="490" y="234" width="92" height="52" rx="12" fill="#dcebe8"/><text x="536" y="268" fill="#315c57">%</text>
+    <rect x="602" y="234" width="92" height="52" rx="12" fill="#0f766e"/><text x="648" y="268" fill="#ffffff">÷</text>
+    <rect x="266" y="300" width="92" height="52" rx="12" fill="#f3f8f7"/><text x="312" y="334" fill="#153d39">7</text>
+    <rect x="378" y="300" width="92" height="52" rx="12" fill="#f3f8f7"/><text x="424" y="334" fill="#153d39">8</text>
+    <rect x="490" y="300" width="92" height="52" rx="12" fill="#f3f8f7"/><text x="536" y="334" fill="#153d39">9</text>
+    <rect x="602" y="300" width="92" height="52" rx="12" fill="#0f766e"/><text x="648" y="334" fill="#ffffff">×</text>
+    <rect x="266" y="366" width="92" height="52" rx="12" fill="#f3f8f7"/><text x="312" y="400" fill="#153d39">4</text>
+    <rect x="378" y="366" width="92" height="52" rx="12" fill="#f3f8f7"/><text x="424" y="400" fill="#153d39">5</text>
+    <rect x="490" y="366" width="92" height="52" rx="12" fill="#f3f8f7"/><text x="536" y="400" fill="#153d39">6</text>
+    <rect x="602" y="366" width="92" height="52" rx="12" fill="#0f766e"/><text x="648" y="400" fill="#ffffff">−</text>
+    <rect x="266" y="432" width="204" height="36" rx="12" fill="#f3f8f7"/><text x="368" y="458" fill="#153d39">0</text>
+    <rect x="490" y="432" width="92" height="36" rx="12" fill="#f3f8f7"/><text x="536" y="458" fill="#153d39">.</text>
+    <rect x="602" y="432" width="92" height="36" rx="12" fill="#0f766e"/><text x="648" y="458" fill="#ffffff">=</text>
+  </g>
+</svg>
