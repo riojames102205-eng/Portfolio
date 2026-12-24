@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" role="img" aria-labelledby="title desc">
+  <title id="title">NextEp watchlist app preview</title>
+  <desc id="desc">A dark movie and series tracker interface with a featured story and watchlist cards.</desc>
+  <defs>
+    <linearGradient id="backdrop" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#19201d"/>
+      <stop offset="1" stop-color="#10110f"/>
+    </linearGradient>
+    <linearGradient id="feature" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#31433a"/>
+      <stop offset="1" stop-color="#1c2923"/>
+    </linearGradient>
+  </defs>
+  <rect width="960" height="540" fill="url(#backdrop)"/>
+  <circle cx="795" cy="170" r="230" fill="#3f5d4c" opacity=".16"/>
+  <rect x="44" y="30" width="872" height="480" rx="24" fill="#151815" stroke="#343a34" stroke-width="2"/>
+  <rect x="70" y="54" width="30" height="30" rx="9" fill="#c5e2a8"/>
+  <text x="85" y="76" text-anchor="middle" fill="#182018" font-family="Arial, sans-serif" font-size="21" font-weight="700">N</text>
+  <text x="112" y="76" fill="#f0f1e9" font-family="Arial, sans-serif" font-size="15" font-weight="700" letter-spacing="2">NEXTEP</text>
+  <text x="886" y="75" text-anchor="end" fill="#a8b0a5" font-family="Arial, sans-serif" font-size="13">YOUR WATCHING DIARY</text>
+  <rect x="70" y="108" width="820" height="190" rx="18" fill="url(#feature)"/>
+  <text x="98" y="149" fill="#c5e2a8" font-family="Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="2">YOUR NEXT STORY STARTS HERE</text>
+  <text x="98" y="198" fill="#f3f3eb" font-family="Arial, sans-serif" font-size="34" font-weight="700">Make room for</text>
+  <text x="98" y="238" fill="#c5e2a8" font-family="Arial, sans-serif" font-size="34" font-weight="700">what's next.</text>
+  <rect x="98" y="257" width="116" height="25" rx="12" fill="#c5e2a8"/>
+  <text x="156" y="274" text-anchor="middle" fill="#192019" font-family="Arial, sans-serif" font-size="11" font-weight="700">＋ ADD A TITLE</text>
+  <rect x="758" y="130" width="102" height="142" rx="12" fill="#8b6850"/>
+  <path d="M758 226 802 177l26 27 32-49v105h-102z" fill="#b9a17a" opacity=".65"/>
+  <circle cx="830" cy="160" r="13" fill="#e0be83" opacity=".9"/>
+  <text x="70" y="339" fill="#f0f1e9" font-family="Arial, sans-serif" font-size="18" font-weight="700">My collection</text>
+  <text x="890" y="338" text-anchor="end" fill="#c5e2a8" font-family="Arial, sans-serif" font-size="12">PLANNED  ·  WATCHING  ·  WATCHED</text>
+  <g>
+    <rect x="70" y="358" width="194" height="120" rx="13" fill="#252c27"/>
+    <rect x="82" y="370" width="54" height="96" rx="8" fill="#496052"/>
+    <circle cx="109" cy="407" r="15" fill="#c5e2a8" opacity=".75"/>
+    <path d="M88 453q21-36 42 0v7H88z" fill="#c5e2a8" opacity=".7"/>
+    <text x="148" y="395" fill="#e9ece4" font-family="Arial, sans-serif" font-size="13" font-weight="700">A new beginning</text>
+    <text x="148" y="418" fill="#9da89d" font-family="Arial, sans-serif" font-size="11">SERIES · PLANNED</text>
+    <text x="148" y="451" fill="#c5e2a8" font-family="Arial, sans-serif" font-size="11">VIEW DETAILS  →</text>
+
+    <rect x="276" y="358" width="194" height="120" rx="13" fill="#252c27"/>
+    <rect x="288" y="370" width="54" height="96" rx="8" fill="#675c75"/>
+    <circle cx="315" cy="404" r="13" fill="#ddc0d8" opacity=".8"/>
+    <path d="M294 453q21-35 42 0v7h-42z" fill="#c4a8c3" opacity=".8"/>
+    <text x="354" y="395" fill="#e9ece4" font-family="Arial, sans-serif" font-size="13" font-weight="700">Beyond the stars</text>
+    <text x="354" y="418" fill="#9da89d" font-family="Arial, sans-serif" font-size="11">ANIME · WATCHING</text>
+    <text x="354" y="451" fill="#c5e2a8" font-family="Arial, sans-serif" font-size="11">VIEW DETAILS  →</text>
+
+    <rect x="482" y="358" width="194" height="120" rx="13" fill="#252c27"/>
+    <rect x="494" y="370" width="54" height="96" rx="8" fill="#6c5944"/>
+    <circle cx="521" cy="404" r="13" fill="#e7ca8f" opacity=".85"/>
+    <path d="M500 453q21-35 42 0v7h-42z" fill="#c5a86d" opacity=".8"/>
+    <text x="560" y="395" fill="#e9ece4" font-family="Arial, sans-serif" font-size="13" font-weight="700">The quiet season</text>
+    <text x="560" y="418" fill="#9da89d" font-family="Arial, sans-serif" font-size="11">MOVIE · WATCHED</text>
+    <text x="560" y="451" fill="#c5e2a8" font-family="Arial, sans-serif" font-size="11">★ 9 / 10</text>
+
+    <rect x="688" y="358" width="194" height="120" rx="13" fill="#252c27"/>
+    <rect x="700" y="370" width="54" height="96" rx="8" fill="#4f6671"/>
+    <circle cx="727" cy="404" r="13" fill="#add2d8" opacity=".85"/>
+    <path d="M706 453q21-35 42 0v7h-42z" fill="#8db8c1" opacity=".8"/>
+    <text x="766" y="395" fill="#e9ece4" font-family="Arial, sans-serif" font-size="13" font-weight="700">Somewhere new</text>
+    <text x="766" y="418" fill="#9da89d" font-family="Arial, sans-serif" font-size="11">SERIES · PLANNED</text>
+    <text x="766" y="451" fill="#c5e2a8" font-family="Arial, sans-serif" font-size="11">VIEW DETAILS  →</text>
+  </g>
+</svg>
